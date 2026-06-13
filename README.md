@@ -1,3 +1,7 @@
+Youtube Playlist - https://www.youtube.com/playlist?list=PLEtjGa9VEukOjnHJOZFAN7YJ_d0QQCc2q
+
+
+
 # Claude Code Skills — 4 Practical Examples
 
 A small collection of **Claude Code Skills** that automate everyday developer
